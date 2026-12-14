@@ -1,0 +1,139 @@
+[
+  {
+    "id": 1,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": {
+          "queryTransform": {
+            "addOrReplaceParams": [
+              { "key": "safe", "value": "active" }
+            ]
+          }
+        }
+      }
+    },
+    "condition": {
+      "urlFilter": "||google.com/search",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": {
+          "queryTransform": {
+            "addOrReplaceParams": [
+              { "key": "adlt", "value": "strict" }
+            ]
+          }
+        }
+      }
+    },
+    "condition": {
+      "urlFilter": "||bing.com/search",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": {
+          "queryTransform": {
+            "addOrReplaceParams": [
+              { "key": "kp", "value": "1" }
+            ]
+          }
+        }
+      }
+    },
+    "condition": {
+      "urlFilter": "||duckduckgo.com/",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/blocked.html?reason=adult"
+      }
+    },
+    "condition": {
+      "requestDomains": [
+        "pornhub.com",
+        "xvideos.com",
+        "xnxx.com",
+        "xhamster.com",
+        "redtube.com",
+        "youporn.com",
+        "onlyfans.com",
+        "chaturbate.com",
+        "livejasmin.com",
+        "stripchat.com",
+        "bongacams.com",
+        "cam4.com",
+        "spankbang.com",
+        "eporner.com",
+        "tube8.com",
+        "beeg.com",
+        "txxx.com",
+        "hentaihaven.xxx",
+        "nhentai.net",
+        "rule34.xxx",
+        "e-hentai.org",
+        "brazzers.com",
+        "realitykings.com",
+        "bangbros.com",
+        "naughtyamerica.com"
+      ],
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 10,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "pornhub.com",
+        "xvideos.com",
+        "xnxx.com",
+        "xhamster.com",
+        "redtube.com",
+        "youporn.com",
+        "onlyfans.com",
+        "chaturbate.com",
+        "livejasmin.com",
+        "stripchat.com",
+        "bongacams.com",
+        "cam4.com",
+        "spankbang.com",
+        "eporner.com",
+        "tube8.com",
+        "beeg.com",
+        "txxx.com",
+        "hentaihaven.xxx",
+        "nhentai.net",
+        "rule34.xxx",
+        "e-hentai.org",
+        "brazzers.com",
+        "realitykings.com",
+        "bangbros.com",
+        "naughtyamerica.com"
+      ],
+      "resourceTypes": ["sub_frame", "xmlhttprequest", "media", "image", "script"]
+    }
+  }
+]
